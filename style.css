@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --bg: #f5f0eb;
+  --card-bg: #ffffff;
+  --accent: #c0392b;
+  --accent2: #2c3e50;
+  --text: #1a1a1a;
+  --muted: #6b6b6b;
+  --border: #ddd5ca;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  padding: 40px 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+.head {
+  text-align: center;
+  padding: 40px 20px 20px;
+  border-bottom: 3px solid var(--accent);
+  margin-bottom: 30px;
+}
+
+.head h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  letter-spacing: 4px;
+  color: var(--accent2);
+}
+
+h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--accent);
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+/* CARD CONTAINER */
+.card-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  flex: 1;
+  min-width: 220px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  line-height: 2.1;
+  color: var(--text);
+  font-weight: 400;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+/* EDUCATION TABLE */
+.tab {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+  overflow-x: auto;
+}
+
+.tab tr {
+  display: grid;
+  grid-template-columns: 1fr 0.6fr 2fr 0.8fr;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tab th tr {
+  background: var(--accent2);
+  border-radius: 8px;
+  padding: 12px 10px;
+  border: none;
+}
+
+.tab th tr td {
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.tab td {
+  font-size: 0.9rem;
+  color: var(--text);
+  padding: 2px 4px;
+}
+
+/* HOBBIES */
+.hobb {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+
+.hobb ol, .schedule ol {
+  padding-left: 20px;
+}
+
+.hobb li {
+  font-size: 0.95rem;
+  padding: 6px 0;
+  color: var(--text);
+  letter-spacing: 0.5px;
+  border-bottom: 1px dashed var(--border);
+}
+
+/* SCHEDULE */
+.schedule {
+  background: var(--accent2);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+
+.schedule h3 {
+  color: #f5f0eb;
+}
+
+.schedule li {
+  font-size: 0.92rem;
+  padding: 7px 0;
+  color: #d0c9c0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  list-style: none;
+  padding-left: 4px;
+}
+
+.schedule li::before {
+  content: "▸ ";
+  color: var(--accent);
+}
+
+/* CONTACT FORM */
+.form {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.form form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form input {
+  margin-left: 10px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+  width: 60%;
+}
+
+.form input:focus {
+  border-color: var(--accent);
+}
+
+.form label, .form br + * {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.form button {
+  margin-top: 6px;
+  padding: 11px 28px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.form button:hover {
+  background: var(--accent2);
+  transform: translateY(-2px);
+}
+
+.form button:active {
+  transform: translateY(0);
+}
